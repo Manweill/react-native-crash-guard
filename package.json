@@ -1,6 +1,6 @@
 {
   "name": "react-native-crash-guard",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "全局崩溃捕获与友好提示（RN 0.72）：拦截 JS 崩溃、原生弹窗提示、日志导出为文件、崩溃时通过事件回调拉取其他日志",
   "author": "Manwei Leung <mic.liangwenwei@foxmail.com>",
   "license": "MIT",
@@ -23,7 +23,6 @@
     "stacktrace",
     "log"
   ],
-  "license": "MIT",
   "sideEffects": false,
   "peerDependencies": {
     "react": "18.2.x",
